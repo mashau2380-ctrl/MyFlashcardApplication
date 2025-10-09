@@ -41,6 +41,7 @@ class MainActivity : ComponentActivity() {
             ) {
                 // Call our app composable function
                 MyFlashcardsApplication()
+                
             }
         }
     }
@@ -161,6 +162,7 @@ fun MyFlashcardsApplication() {
                         Spacer(modifier = Modifier.width(8.dp))
                         Text("Start Quiz", style = MaterialTheme.typography.titleMedium)
                     }
+
                 }
             }
 

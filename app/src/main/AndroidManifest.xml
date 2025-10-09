@@ -12,6 +12,11 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyFlashcardApplication">
         <activity
+            android:name=".QuestionActivity2"
+            android:exported="false"
+            android:label="@string/title_activity_question2"
+            android:theme="@style/Theme.MyFlashcardApplication" />
+        <activity
             android:name=".Score"
             android:exported="false"
             android:label="@string/title_activity_score"
