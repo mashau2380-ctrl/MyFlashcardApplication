@@ -39,7 +39,7 @@ class MainActivity : ComponentActivity() {
                     onSecondary = Color.White
                 )
             ) {
-                // Call our app composable functio
+                // Call our app composable function
                 FlashcardsApp()
             }
         }
