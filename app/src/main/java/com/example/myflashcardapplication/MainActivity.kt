@@ -40,14 +40,14 @@ class MainActivity : ComponentActivity() {
                 )
             ) {
                 // Call our app composable function
-                FlashcardsApp()
+                MyFlashcardsApplication()
             }
         }
     }
 }
 
 @Composable
-fun FlashcardsApp() {
+fun MyFlashcardsApplication() {
     // screenState controls which sceen to show: "welcome", "question", or "score"
     var screenState by remember { mutableStateOf("welcome") }
     var currentQuestionIndex by remember { mutableIntStateOf(0) }
